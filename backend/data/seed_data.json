@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo Passenger",
+      "email": "demo@example.com",
+      "mobile": "9876543210",
+      "password": "demo123"
+    }
+  ],
+  "trains": [
+    {
+      "id": 101,
+      "number": "12951",
+      "name": "Mumbai Rajdhani",
+      "source": "Mumbai Central",
+      "destination": "New Delhi",
+      "departure": "16:35",
+      "arrival": "08:35",
+      "fare": 1800,
+      "seats": 40
+    },
+    {
+      "id": 102,
+      "number": "12137",
+      "name": "Punjab Mail",
+      "source": "Mumbai CSMT",
+      "destination": "Firozpur Cantt",
+      "departure": "19:35",
+      "arrival": "05:10",
+      "fare": 950,
+      "seats": 25
+    },
+    {
+      "id": 103,
+      "number": "11013",
+      "name": "Coimbatore Express",
+      "source": "Mumbai CSMT",
+      "destination": "Coimbatore",
+      "departure": "22:00",
+      "arrival": "07:00",
+      "fare": 1100,
+      "seats": 18
+    },
+    {
+      "id": 104,
+      "number": "12009",
+      "name": "Shatabdi Express",
+      "source": "Mumbai Central",
+      "destination": "Ahmedabad",
+      "departure": "06:25",
+      "arrival": "12:55",
+      "fare": 750,
+      "seats": 0
+    },
+    {
+      "id": 105,
+      "number": "12617",
+      "name": "Mangala Lakshadweep Express",
+      "source": "Mumbai CSMT",
+      "destination": "Ernakulam",
+      "departure": "12:05",
+      "arrival": "14:30",
+      "fare": 1250,
+      "seats": 32
+    }
+  ],
+  "bookings": [],
+  "next_user_id": 2,
+  "next_booking_id": 1001
+}
