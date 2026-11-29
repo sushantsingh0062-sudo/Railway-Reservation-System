@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://railway-reservation-backend-wzbu.onrender.com";
 
 const state = {
   view: "trains",
@@ -21,7 +21,7 @@ const STORAGE_RECENT_KEY = "raildesk_recent_pnrs";
 
 // Conditional progressive-enhancement fallbacks
 if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
-  import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js").catch(() => {});
+  import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js").catch(() => { });
 }
 
 function setupDialogLightDismissFallback() {
@@ -817,7 +817,7 @@ async function handleBookingSubmit(e) {
           state.displayedTrains = d.trains || [];
           renderTrainsTable(state.displayedTrains);
         })
-        .catch(() => {});
+        .catch(() => { });
     } else {
       loadAllTrains();
     }
